@@ -19,8 +19,8 @@ window.WEDDING_CONFIG = {
     /* The bride is always listed first.
        name     → used everywhere on the site
        fullName → used only in the Our Families section */
-    bride: { name: 'Sujithra', fullName: 'Sujithra' },
-    groom: { name: 'Deepan',   fullName: 'Deepan' }
+    bride: { name: 'Sujithra', fullName: 'Sujithra.S' },
+    groom: { name: 'Deepan',   fullName: 'Deepan.K' }
   },
 
   /* ---- Wedding ceremony ---- */
@@ -74,14 +74,14 @@ window.WEDDING_CONFIG = {
     /* Paste your Google Apps Script Web App URL here (ends in /exec).
        Leave empty ('') and the form is shown as "awaiting setup"
        and will NOT pretend to accept responses. See README.md. */
-    endpoint: '',
+    endpoint: 'https://script.google.com/macros/s/AKfycbznOzhL5SaaZC61tOUeFnU8IhyIDzW29mp7mdL5IX8Kg4zMvlEyp4bou8u_uoWnnUx-/exec',
     maxGuests: 10
   },
 
   music: {
     /* Place the supplied track at this path. If the file is missing,
        the music button simply stays hidden. */
-    src: 'assets/audio/wedding-song.mp3',
+    src: 'assets/audio/ReelAudio-15151.mp3',
     volume: 0.45,          // 0–1 background level
     fadeInSeconds: 1,
     fadeOutSeconds: 1.8,

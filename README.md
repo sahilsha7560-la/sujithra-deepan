@@ -40,7 +40,7 @@ assets/
   video/opening-video.mp4   intro video (portrait 9:16, 720×1280, 10 s, no audio track)
   video/opening-poster.jpg  intro cover / fallback image (first frame of the video)
   art/                      couple pencil sketch, henna feet, terracotta artwork
-  audio/wedding-song.mp3    background music
+  audio/ReelAudio-15151.mp3  background music
 google-apps-script/rsvp.gs  RSVP backend for Google Sheets
 ```
 
@@ -120,7 +120,7 @@ The page shows "Thank you … your RSVP has been received" **only** after the sc
 
 ## Music
 
-- File path: `assets/audio/wedding-song.mp3` (change in `js/config.js` → `music.src` if needed).
+- File path: `assets/audio/ReelAudio-15151.mp3` (change in `js/config.js` → `music.src` if needed).
 - Starts **from the beginning (0:00) the moment the visitor taps "Tap to Begin"** and keeps playing through the intro and the whole site. The intro video has no audio track, so the two never overlap.
 - Fades in over 1 s to a background level of 45 %; the floating ♪ button (bottom-right) mutes/unmutes with a fade.
 - The track (~44 s) loops **gently**: fade out → 1.5 s pause → fade back in. Set `loop: false` in `config.js` to play it once.
