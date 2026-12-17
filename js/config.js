@@ -81,7 +81,7 @@ window.WEDDING_CONFIG = {
   music: {
     /* Place the supplied track at this path. If the file is missing,
        the music button simply stays hidden. */
-    src: 'assets/audio/ReelAudio-15151.mp3',
+    src: 'assets/audio/sita-kalyanam_dqs967mG.mp3',
     volume: 0.45,          // 0–1 background level
     fadeInSeconds: 1,
     fadeOutSeconds: 1.8,
