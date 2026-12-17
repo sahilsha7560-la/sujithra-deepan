@@ -67,8 +67,7 @@ window.WEDDING_CONFIG = {
       parents:  ['Late Chandran K.', 'Mrs. Sujatha P. K.'],
       address:  ['Kaithakkal House', 'Chakkalakuth', 'Nilambur']
     },
-    complimentsFrom: 'Senthilkumar, Sunitha, Amit Sen & Akshit Sen',
-    respectsFrom: 'Dhanya K., Radhakrishnan P. R., Diya Krishna'
+    complimentsFrom: 'Senthilkumar, Sunitha, Amit Sen, Akshit Sen, Dhanya K., Radhakrishnan P. R. & Diya Krishna'
   },
 
   rsvp: {
