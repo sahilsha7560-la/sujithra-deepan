@@ -51,7 +51,7 @@ window.WEDDING_CONFIG = {
       name:      'Vyapara Bhavan Auditorium',
       placeFull: 'Nilambur, Kerala',
       placeShort:'Nilambur',
-      mapUrl:    'https://share.google/By0nn3gcTWLSzjko8'
+      mapUrl:    'https://share.google/bZ1jWWgxvtz8rqwLM'
     }
   },
 
@@ -67,7 +67,8 @@ window.WEDDING_CONFIG = {
       parents:  ['Late Chandran K.', 'Mrs. Sujatha P. K.'],
       address:  ['Kaithakkal House', 'Chakkalakuth', 'Nilambur']
     },
-    complimentsFrom: 'Senthilkumar, Sunitha, Amit Sen & Akshit Sen'
+    complimentsFrom: 'Senthilkumar, Sunitha, Amit Sen & Akshit Sen',
+    respectsFrom: 'Dhanya K., Radhakrishnan P. R., Diya Krishna'
   },
 
   rsvp: {

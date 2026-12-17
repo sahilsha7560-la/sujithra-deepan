@@ -575,6 +575,7 @@ main.is-visible{ opacity:1; transition:opacity 1.2s var(--ease-soft); }
 /* "With best compliments from" line under the two family panels */
 .family-compliments{ margin-top:28px; text-shadow:none; }
 .family-compliments .rel{ font-family:var(--font-display); font-style:italic; font-size:16px; color:var(--gold-text); }
+.family-compliments .siblings + .rel{ margin-top:20px; }
 .family-compliments .siblings{ margin:6px auto 0; max-width:30em; font-family:var(--font-display); font-weight:600; font-size:clamp(18px,4.4vw,20px); color:var(--brown); line-height:1.5; text-wrap:balance; }
 
 /* ============================================================
@@ -756,31 +757,20 @@ main.is-visible{ opacity:1; transition:opacity 1.2s var(--ease-soft); }
    ============================================================ */
 .moments-card{
   position:relative; margin:8px auto 0;
-  width:min(78vw, 360px);
-  padding:10px;
-  background:linear-gradient(165deg, rgba(255,252,245,.92), rgba(246,236,218,.86));
-  border:1px solid rgba(217,171,85,.5); border-radius:8px;
-  box-shadow:0 0 0 5px rgba(255,250,240,.45), 0 22px 46px -28px rgba(90,36,16,.4);
+  width:min(84vw, 380px);
+  padding:0; background:none; border:0; box-shadow:none;
   transform:rotate(-1.2deg);
 }
-.moments-photo{ position:relative; overflow:hidden; border-radius:4px; cursor:pointer; aspect-ratio:9/16; background:#EFE4D2; }
+.moments-photo{ position:relative; cursor:pointer; aspect-ratio:1152/1552; }
 .moments-photo img{
-  width:100%; height:100%; object-fit:cover;
-  opacity:.78;
-  filter:saturate(.7) sepia(.18) contrast(.9) brightness(1.04);
-  transition:opacity .6s var(--ease-soft), filter .6s var(--ease-soft);
-}
-.moments-photo::after{
-  /* ivory wash that keeps the photo gentle and lets it melt into the page */
-  content:''; position:absolute; inset:0; pointer-events:none;
-  background:
-    linear-gradient(180deg, rgba(245,232,213,.28), rgba(245,232,213,0) 30%, rgba(245,232,213,0) 70%, rgba(245,232,213,.35)),
-    radial-gradient(ellipse at center, transparent 55%, rgba(245,232,213,.45) 100%);
+  width:100%; height:100%; object-fit:contain;
+  /* the supplied collage is already black & white; its white gutters are transparent */
+  transition:transform .6s var(--ease-soft);
 }
 @media (hover:hover) and (pointer:fine){
-  .moments-photo:hover img{ opacity:.9; filter:saturate(.8) sepia(.12) contrast(.94) brightness(1.03); }
+  .moments-photo:hover img{ transform:scale(1.015); }
 }
-@media (min-width:900px){ .moments-card{ width:380px; } }
+@media (min-width:900px){ .moments-card{ width:420px; } }
 
 /* ============================================================
    COLOUR CODE — rolled fabric swatches

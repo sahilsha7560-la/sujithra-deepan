@@ -58,7 +58,7 @@ The countdowns use India time (`+05:30`), so they are correct for guests in any 
 
 ### Map links
 - Wedding → `venue.mapUrl` (`maps.app.goo.gl/2swGpaMHqriiJAJNA`) — opens *Sree Pavithra Kalyana Mandapam*, Alathur.
-- Reception → `reception.venue.mapUrl` (`share.google/By0nn3gcTWLSzjko8`) — please tap it once on a phone to confirm it opens Vyapara Bhavan Auditorium, Nilambur.
+- Reception → `reception.venue.mapUrl` (`share.google/bZ1jWWgxvtz8rqwLM`) — please tap it once on a phone to confirm it opens Vyapara Bhavan Auditorium, Nilambur.
 
 Each link is also written in `index.html` as the no-JavaScript fallback; keep them in sync if you change one.
 
@@ -73,24 +73,24 @@ Each link is also written in `index.html` as the no-JavaScript fallback; keep th
 5. The Wedding Reception (same design, with its own countdown)
 6. Our Families (from the invitation card)
 7. Terracotta artwork
-8. Wedding venue
-9. RSVP & Wishes
-10. Closing
+8. Sweet Memories (couple photo collage)
+9. Wedding venue
+10. RSVP & Wishes
+11. Closing
 
 ## Showing the hidden sections
 
-Three sections are hidden (wrapped in HTML comments in `index.html`) because the photos / content are not available yet:
+Two sections are hidden (wrapped in HTML comments in `index.html`) because the photos / content are not available yet:
 
 | Section | Marker in `index.html` |
 |---------|------------------------|
-| Our Moments (photo) | `<!-- 06 · OUR MOMENTS` … `END OUR MOMENTS -->` |
 | Wedding Gallery | `<!-- 06 · WEDDING GALLERY — hidden for now` … `END WEDDING GALLERY -->` |
 | Colour Code (dress code) | `<!-- 08 · COLOUR CODE` … `END COLOUR CODE -->` |
 
-**Our Moments / Colour Code:** delete the first comment line and the `END … -->` line.
+**Colour Code:** delete the first comment line and the `END … -->` line.
 **Wedding Gallery:** delete those two lines, then inside it replace every `<!~~` with `<!--` and every `~~>` with `-->`.
 
-Photos for Moments / Gallery are expected at `assets/couple/` (`our-moments.webp`, `groom.webp`, `bride.webp`, `couple-01.webp`, `couple-02.webp`, `couple-03.webp`) — add your own files with those names (1200–1600 px, WebP/JPG, under ~400 KB each). The venue card has no photo; the comment inside it explains how to add one at `assets/venue/venue.webp`.
+The **Sweet Memories** collage is live (`assets/couple/our-moments.webp`, 3:4). Gallery photos are expected at `assets/couple/` (`groom.webp`, `bride.webp`, `couple-01.webp`, `couple-02.webp`, `couple-03.webp`) — add your own files with those names (1200–1600 px, WebP/JPG, under ~400 KB each). The venue card has no photo; the comment inside it explains how to add one at `assets/venue/venue.webp`.
 
 ---
 
