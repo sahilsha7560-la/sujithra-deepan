@@ -74,7 +74,7 @@ window.WEDDING_CONFIG = {
     /* Paste your Google Apps Script Web App URL here (ends in /exec).
        Leave empty ('') and the form is shown as "awaiting setup"
        and will NOT pretend to accept responses. See README.md. */
-    endpoint: 'https://script.google.com/macros/s/AKfycbznOzhL5SaaZC61tOUeFnU8IhyIDzW29mp7mdL5IX8Kg4zMvlEyp4bou8u_uoWnnUx-/exec',
+    endpoint: 'https://script.google.com/macros/s/AKfycbyFbQmgFsQnNPHqi8qAUrli3U9ppdW6jHgAvMYiCb6AZ1jj_dCi4XwlslweMfZ-R8om/exec',
     maxGuests: 10
   },
 
